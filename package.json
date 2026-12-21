@@ -1,0 +1,6 @@
+{
+  "name": "pharma-plus",
+  "private": true,
+  "scripts": { "start": "python3 -m http.server 5174" },
+  "dependencies": { "@neondatabase/serverless": "^1.0.0" }
+}
